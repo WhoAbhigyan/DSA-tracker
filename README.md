@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0088-merge-sorted-array) |
 | [0239-sliding-window-maximum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0239-sliding-window-maximum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -64,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
