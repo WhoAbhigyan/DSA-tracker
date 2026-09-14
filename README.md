@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
+| [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0239-sliding-window-maximum) |
@@ -22,15 +23,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
+| [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 | [0152-maximum-product-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0152-maximum-product-subarray) |
 ## Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
+| [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
+| [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 ## Queue
 |  |
 | ------- |
@@ -72,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
