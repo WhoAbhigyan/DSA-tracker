@@ -30,11 +30,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
+| [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
+| [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -97,4 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0025-reverse-nodes-in-k-group) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
