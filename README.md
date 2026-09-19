@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0239-sliding-window-maximum) |
+| [0303-range-sum-query-immutable](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0303-range-sum-query-immutable) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1732-find-the-highest-altitude](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1732-find-the-highest-altitude) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0303-range-sum-query-immutable) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1732-find-the-highest-altitude](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1732-find-the-highest-altitude) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0303-range-sum-query-immutable) |
 | [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
