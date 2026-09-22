@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0239-sliding-window-maximum) |
 | [0303-range-sum-query-immutable](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1732-find-the-highest-altitude](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1732-find-the-highest-altitude) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
 ## Math
 |  |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1732-find-the-highest-altitude](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1732-find-the-highest-altitude) |
