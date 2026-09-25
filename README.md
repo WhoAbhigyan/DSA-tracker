@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
+| [0144-binary-tree-preorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0144-binary-tree-preorder-traversal) |
 | [0901-online-stock-span](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0144-binary-tree-preorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -124,4 +126,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0141-linked-list-cycle) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
