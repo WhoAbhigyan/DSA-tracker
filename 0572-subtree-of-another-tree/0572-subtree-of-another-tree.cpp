@@ -11,21 +11,21 @@
  */
 class Solution {
 public:
-    bool isIdentical(TreeNode* p,TreeNode* q){
-        if(p==NULL ||q==NULL){
-            return p==q;
+    bool isIndetical(TreeNode* q,TreeNode* p){
+        if(q==NULL ||p==NULL){
+            return q==p;
         }
-        int isLeftSame=isIdentical(p->left,q->left);
-        int isRightSame=isIdentical(p->right,q->right);
-        return isLeftSame && isRightSame && p->val==q->val;
+        return p->val==q->val && isIndetical(q->left,p->left) && isIndetical(q->right,p->right);
+
     }
     bool isSubtree(TreeNode* root, TreeNode* subRoot) {
         if(root==NULL || subRoot==NULL){
             return root==subRoot;
         }
-        if(root->val==subRoot->val && isIdentical(root,subRoot)){
+        if(root->val==subRoot->val && isIndetical(root,subRoot)){
             return true;
         }
-        return isSubtree(root->left,subRoot) || isSubtree(root->right,subRoot);
+        return isSubtree(root->right,subRoot) || isSubtree(root->left,subRoot);
+        
     }
 };
