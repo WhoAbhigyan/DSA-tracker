@@ -14,14 +14,11 @@ class Solution {
 public:
     vector<vector<int>> levelOrder(TreeNode* root) {
         vector<vector<int>> ans;
-
         if (root == nullptr) {
             return ans;
         }
-
         queue<TreeNode*> q;
         q.push(root);
-
         while (!q.empty()) {
             int n = q.size();
             vector<int> level;
