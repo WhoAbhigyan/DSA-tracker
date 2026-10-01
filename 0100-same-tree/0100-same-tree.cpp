@@ -12,12 +12,11 @@
 class Solution {
 public:
     bool isSameTree(TreeNode* p, TreeNode* q) {
-        if(p== NULL || q==NULL){return q==p;}
-    bool isleft=isSameTree(p->left,q->left);
-    bool isright=isSameTree(p->right,q->right);
-
-    return isleft && isright && q->val==p->val;
-        
-        
+        if(p==NULL || q==NULL){
+            return p==q;
+        }
+        int leftSame=isSameTree(p->left,q->left);
+        int rightSame=isSameTree(p->right,q->right);
+        return leftSame && rightSame && p->val==q->val;
     }
 };
