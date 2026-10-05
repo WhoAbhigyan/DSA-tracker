@@ -21,7 +21,7 @@ public:
         if(leftLCA != NULL && rightLCA != NULL) {
             return root;
         }
-        else if(leftLCA != NULL) {
+        else if(rightLCA == NULL) {
             return leftLCA;
         }
         else {
