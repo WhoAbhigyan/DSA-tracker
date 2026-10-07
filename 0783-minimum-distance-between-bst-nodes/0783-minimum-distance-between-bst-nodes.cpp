@@ -11,23 +11,21 @@
  */
 class Solution {
 public:
-
-    void inorder(TreeNode* root, vector<int>& arr) {
-        if(root == NULL) {
+    int ans=INT_MAX;
+    TreeNode* prev=NULL;
+    void inorder(TreeNode* root){
+        if(root==NULL){
             return;
         }
-        inorder(root->left, arr);
-        arr.push_back(root->val);
-        inorder(root->right, arr);
-    }
-
-    int minDiffInBST(TreeNode* root) {
-        vector<int> arr;
-        inorder(root, arr);
-        int ans = INT_MAX;
-        for(int i = 1; i < arr.size(); i++) {
-            ans = min(ans, arr[i] - arr[i-1]);
+        inorder(root->left);
+        if(prev!=NULL){
+            ans=min(ans,root->val-prev->val);
         }
+        prev=root;
+        inorder(root->right);
+    }
+    int minDiffInBST(TreeNode* root) {
+        inorder(root);
         return ans;
     }
 };
