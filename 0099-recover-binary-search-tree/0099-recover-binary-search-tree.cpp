@@ -11,9 +11,9 @@
  */
 class Solution {
 public:
-    TreeNode* prev=NULL;
     TreeNode* first=NULL;
     TreeNode* sec=NULL;
+    TreeNode* prev=NULL;
     void inorder(TreeNode* root){
         if(root==NULL){
             return;
