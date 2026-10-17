@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0152-maximum-product-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0239-sliding-window-maximum) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0141-linked-list-cycle) |
 | [0560-subarray-sum-equals-k](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/1248-count-number-of-nice-subarrays) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Matrix
 |  |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -206,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/WhoAbhigyan/DSA-tracker/tree/master/0111-minimum-depth-of-binary-tree) |
