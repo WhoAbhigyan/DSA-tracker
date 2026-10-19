@@ -19,7 +19,7 @@ public:
         }
     return -1;
     }
-    TreeNode* helper(vector<int>& inorder, vector<int>& postorder,int &postIdx,int left,int right) {
+    TreeNode* helper(vector<int>& inorder, vector<int>& postorder,int &postIdx,int left,int right){
         if(left>right){
             return NULL;
         }
