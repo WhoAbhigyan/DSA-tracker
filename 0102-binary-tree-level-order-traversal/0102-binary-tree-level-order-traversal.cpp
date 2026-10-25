@@ -24,15 +24,15 @@ public:
             vector<int> level;
 
             for (int i = 0; i < n; i++) {
-                TreeNode* node = q.front();
+                TreeNode* curr = q.front();
                 q.pop();
 
-                level.push_back(node->val);
-                if (node->left != nullptr) {
-                    q.push(node->left);
+                level.push_back(curr->val);
+                if (curr->left != nullptr) {
+                    q.push(curr->left);
                 }
-                if (node->right != nullptr) {
-                    q.push(node->right);
+                if (curr->right != nullptr) {
+                    q.push(curr->right);
                 }
             }
             ans.push_back(level);
