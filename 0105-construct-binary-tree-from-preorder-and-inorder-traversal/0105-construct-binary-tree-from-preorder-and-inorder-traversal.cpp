@@ -11,32 +11,27 @@
  */
 class Solution {
 public:
-    unordered_map<int,int>mp;
-    // int search(vector<int>& inorder,int left,int right,int val){
-    //     for(int i=0;i<inorder.size();i++){
-    //         if(inorder[i]==val){
-    //             return i;
-    //         }
-    //     }
-    //     return -1;
-    // }
-    TreeNode* helper(vector<int>& preorder, vector<int>& inorder,int& preIdx,int left,int right){
+    int search(vector<int>& inorder,int left,int right,int val){
+        for(int i=0;i<inorder.size();i++){
+            if(inorder[i]==val){
+                return i;
+            }
+        }
+        return -1;
+    }
+    TreeNode* helper(vector<int>& preorder, vector<int>& inorder,int &preIdx,int left,int right){
         if(left>right){
             return NULL;
         }
         TreeNode* root=new TreeNode(preorder[preIdx]);
-        // int inIdx=search(inorder,right,left,preorder[preIdx]);
-        int inIdx=mp[preorder[preIdx]];
         preIdx++;
+        int inIdx=search(inorder,left,right,root->val);
         root->left=helper(preorder,inorder,preIdx,left,inIdx-1);
         root->right=helper(preorder,inorder,preIdx,inIdx+1,right);
         return root;
     }
     TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-         for(int i = 0; i < inorder.size(); i++) {
-            mp[inorder[i]] = i;
-        }
-        int preIdx = 0;
+        int preIdx=0;
         return helper(preorder,inorder,preIdx,0,inorder.size()-1);
     }
 };
